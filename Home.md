@@ -12,6 +12,10 @@ A blender 3 Stable Diffusion depot
 
         isRenAnim : bool
             set it true when you want to render seq
+        sd_isImg2img : bool
+            set it true when you want to use img2img
+        sd_base_image : str
+            a base image for imag2img cmd
         sd_prompt : str
             sd prompt
         sd_negative_prompt : str
@@ -22,3 +26,5 @@ A blender 3 Stable Diffusion depot
             output folder
         sd_isrembg : bool
             remove bg in sd output img
+
+![image](https://user-images.githubusercontent.com/11515922/226156032-aa4d3d11-2f38-4f93-8036-a146059630c8.png)
