@@ -1,12 +1,11 @@
 # B2SD
 A blender 3 Stable Diffusion depot
 
-## Install:
+## Install
 1. Opne window cmd and install rembg by run this cmd:
 
         Path\to\blender\3.4\python\bin\python.exe -m pip install rempbg
 2. Run blender install addon from https://github.com/nguyenvuducthuy/thuy_b2sd
-3. Follow this video
 4. Basic params
 
         isRenAnim : bool
@@ -21,3 +20,5 @@ A blender 3 Stable Diffusion depot
             output folder
         sd_isrembg : bool
             remove bg in sd output img
+![image](https://user-images.githubusercontent.com/11515922/226150274-21d9ea08-6e23-4162-8d1f-04f7dfef0641.png)
+
