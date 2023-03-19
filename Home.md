@@ -2,9 +2,9 @@
 A blender 3 Stable Diffusion depot
 
 ## Install
-1. Opne window cmd and install rembg by run this cmd:
+1. Open window cmd and install rembg by run this cmd:
 
-        Path\to\blender\3.4\python\bin\python.exe -m pip install rempbg
+        Path\to\blender\3.4\python\bin\python.exe -m pip install rembg
 2. Run blender install addon from https://github.com/nguyenvuducthuy/thuy_b2sd
 4. Basic params
 
