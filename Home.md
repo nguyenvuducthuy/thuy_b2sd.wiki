@@ -31,6 +31,7 @@ A blender 3 Stable Diffusion depot
             some parameters from stable diffusion webui
             ex:
                 Steps: 20, Sampler: DPM++ 2M Karras, CFG scale: 7, Seed: 88888, Size: 512x512, Model hash: 0b9c8fd3a8, Model: macaronMix_v10, Denoising strength: 0.75
+6. Add blender collection into render_collection parameter in order to render control net image
 
 ![image](https://user-images.githubusercontent.com/11515922/227706024-7092584a-b9a0-43e3-b708-c3012e36e366.png)
 
