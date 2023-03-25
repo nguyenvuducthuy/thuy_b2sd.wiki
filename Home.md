@@ -4,11 +4,12 @@ A blender 3 Stable Diffusion depot
 ## Install:
 1. Opne window cmd and install rembg by run this cmd:
 
-        Path\to\blender\3.4\python\bin\python.exe -m pip install rempbg
-2. Install pillow module
+        Path\to\blender\3.4\python\bin\python.exe -m pip install rembg
+3. Install pillow module
+
         Path\to\blender\3.4\python\bin\python.exe -m pip install Pillow
-2. Run blender install addon from https://github.com/nguyenvuducthuy/thuy_b2sd
-4. Basic params
+4. Run blender install addon from https://github.com/nguyenvuducthuy/thuy_b2sd
+5. Basic params
 
         isRenAnim : bool
             set it true when you want to render seq
@@ -26,5 +27,10 @@ A blender 3 Stable Diffusion depot
             output folder
         sd_isrembg : bool
             remove bg in sd output img
+        sd_args : string
+            some parameters from stable diffusion webui
+            ex:
+                Steps: 20, Sampler: DPM++ 2M Karras, CFG scale: 7, Seed: 88888, Size: 512x512, Model hash: 0b9c8fd3a8, Model: macaronMix_v10, Denoising strength: 0.75
 
-![image](https://user-images.githubusercontent.com/11515922/226156032-aa4d3d11-2f38-4f93-8036-a146059630c8.png)
+![image](https://user-images.githubusercontent.com/11515922/227706024-7092584a-b9a0-43e3-b708-c3012e36e366.png)
+
