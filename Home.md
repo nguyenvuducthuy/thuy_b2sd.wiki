@@ -8,7 +8,7 @@ A blender 3 Stable Diffusion depot
 3. Install pillow module
 
         Path\to\blender\3.4\python\bin\python.exe -m pip install Pillow
-4. Run blender install addon from https://github.com/nguyenvuducthuy/thuy_b2sd
+4. Run blender and install addon from https://github.com/nguyenvuducthuy/thuy_b2sd
 5. Basic params
 
         isRenAnim : bool
