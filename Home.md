@@ -2,13 +2,13 @@
 A blender 3 Stable Diffusion depot
 
 ## Install:
-1. Opne window cmd and install rembg by run this cmd:
+1. Opne window cmd and install rembg, the tool still run without it but you cannot use rembg feature
 
         Path\to\blender\3.4\python\bin\python.exe -m pip install rembg
-3. Install pillow module
+3. Install pillow module good to have but the tool still run without it
 
         Path\to\blender\3.4\python\bin\python.exe -m pip install Pillow
-4. Run blender and install addon from https://github.com/nguyenvuducthuy/thuy_b2sd
+4. Run blender and install addon from https://github.com/nguyenvuducthuy/thuy_b2sd/releases
 5. Basic params
 
         isRenAnim : bool
@@ -33,5 +33,5 @@ A blender 3 Stable Diffusion depot
                 Steps: 20, Sampler: DPM++ 2M Karras, CFG scale: 7, Seed: 88888, Size: 512x512, Model hash: 0b9c8fd3a8, Model: macaronMix_v10, Denoising strength: 0.75
 6. Add blender collection into render_collection parameter in order to render control net image
 
-![image](https://user-images.githubusercontent.com/11515922/227706024-7092584a-b9a0-43e3-b708-c3012e36e366.png)
+![image](https://user-images.githubusercontent.com/11515922/227767676-0a02f8ae-5fe9-440b-b117-48c91d867cbb.png)
 
