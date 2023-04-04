@@ -35,7 +35,11 @@ A blender 3 Stable Diffusion depot
 
 ![image](https://user-images.githubusercontent.com/11515922/227767676-0a02f8ae-5fe9-440b-b117-48c91d867cbb.png)
 
-7. Make sure you have a render layer has same name with control net model like in this image below
+7. Make sure you have a render layer that has same name with control net model like in this image below
 
 ![image](https://user-images.githubusercontent.com/11515922/227767897-c5ca12b7-535f-4293-8bc1-5376a3e77cf7.png)
+
+8. Add a segmentation tool
+
+![image](https://user-images.githubusercontent.com/11515922/229742206-f4587b19-a5ea-48a4-b929-47943be57fd9.png)
 
