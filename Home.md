@@ -39,7 +39,13 @@ A blender 3 Stable Diffusion depot
 
 ![image](https://user-images.githubusercontent.com/11515922/227767897-c5ca12b7-535f-4293-8bc1-5376a3e77cf7.png)
 
-8. Add a segmentation tool
+8. Add a segmentation tool, select a mesh and choose a name in ui list and hit segmenting button
 
 ![image](https://user-images.githubusercontent.com/11515922/229742206-f4587b19-a5ea-48a4-b929-47943be57fd9.png)
+
+color will be drawn in vertex color so you need to set a material like this to render correct
+
+![image](https://user-images.githubusercontent.com/11515922/229742853-05d054bc-ae37-4781-9174-45cc895a3311.png)
+
+
 
